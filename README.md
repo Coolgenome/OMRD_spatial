@@ -7,23 +7,23 @@ This is the code for the manuscript "Longitudinal spatial multi-omics defines tu
 ## Content
 The code covers the following analysis:
 
-# Figure 1.R
-Pathological landscape of the study cohort.
+`Figure 1.R`
+> Pathological landscape of the study cohort.
 
-# Figure 2.R
+`Figure 2.R`
 Spatial niches, TME compositions, spatial organizations, and spatial community analysis.
 
-# Figure 3.R
-Tertiary lymphoid structure (TLS) landscape.
+`Figure 3.R`
+> Tertiary lymphoid structure (TLS) landscape.
 
-# Figure 4.R
-Spatial interaction network, spatial gradient, and spatial cell-cell communication analysis.
+`Figure 4.R`
+> Spatial interaction network, spatial gradient, and spatial cell-cell communication analysis.
 
-# Figure 5.R
-Spatial InferCNV analysis, phylogenetic tree building, tumor clone and phenotype.
+`Figure 5.R`
+> Spatial InferCNV analysis, phylogenetic tree building, tumor clone and phenotype.
 
-# Figure 6.R
-Tumor phenotype, spatially informed MRD composite score, validations.
+`Figure 6.R`
+> Tumor phenotype, spatially informed MRD composite score, validations.
 
 ## Contact
 For any questions, please leave your comment in GitHub or contact Yibo Dai (ydai6@mdanderson.org). We will help address the issues as soon as possible.
