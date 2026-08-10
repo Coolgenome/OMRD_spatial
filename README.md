@@ -6,4 +6,4 @@ This is the code for the manuscript "Longitudinal spatial multi-omics defines tu
 
 
 ## Contact
-For any questions, please contact Yibo Dai (ydai6@mdanderson.org). We will response as soon as possible.
+For any questions, please contact Yibo Dai (ydai6@mdanderson.org). We will respond as soon as possible.
