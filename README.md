@@ -26,7 +26,8 @@ The code covers the following analysis:
 > Tumor phenotype, spatially informed MRD composite score, validations.
 
 
-The demo dataset along with important intermediary results are in the `data/` folder.
+The demo dataset along with important intermediary results are stored in the `/data/` folder.
+
 
 ## Contact
 For any questions, please leave your comment in GitHub or contact Yibo Dai (ydai6@mdanderson.org). We will help address the issues as soon as possible.
