@@ -11,7 +11,7 @@ The code covers the following analysis:
 > Pathological landscape of the study cohort.
 
 `Figure 2.R`
-Spatial niches, TME compositions, spatial organizations, and spatial community analysis.
+> Spatial niches, TME compositions, spatial organizations, and spatial community analysis.
 
 `Figure 3.R`
 > Tertiary lymphoid structure (TLS) landscape.
