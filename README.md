@@ -28,6 +28,8 @@ The code covers the following analysis:
 
 The demo dataset along with important intermediary results are stored in the `/data/` folder.
 
+The source Visium data associated with this study can be downloaded from: https://zenodo.org/records/21844216.
+
 
 ## Contact
 For any questions, please leave your comment in GitHub or contact Yibo Dai (ydai6@mdanderson.org). We will help address the issues as soon as possible.
