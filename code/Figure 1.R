@@ -26,6 +26,9 @@ OMRD_demo <- RunPCA(OMRD_demo, assay = "RNA", npcs = 50)
 OMRD_demo <- IntegrateLayers(object = OMRD_demo, method = RPCAIntegration,
                              orig.reduction = "pca", new.reduction = "integrated.rpca",
                              k.weight = 50, verbose = TRUE)
+# Here some users may encounter errors in the IntegrateLayers step due to package version issue. 
+# In this case, please download the source data from the Zenodo repository, which will allow for running the full pipeline.
+# Otherwise, users may directly use the UMAP coordinates provided below for downstream analyses.
 
 OMRD_demo <- FindNeighbors(OMRD_demo, reduction = "integrated.rpca", dims = 1:40, k.param=50, graph.name=c("nn.rpca","snn.rpca"))
 OMRD_demo <- FindClusters(OMRD_demo, resolution = 0.5, graph.name="snn.rpca", cluster.name = "rpca_clusters")
