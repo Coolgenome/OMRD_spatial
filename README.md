@@ -20,7 +20,7 @@ The code covers the following analysis:
 > Spatial interaction network, spatial gradient, and spatial cell-cell communication analysis.
 
 `Figure 5.R`
-> Spatial InferCNV analysis, phylogenetic tree building, tumor clone and phenotype. n\
+> Spatial InferCNV analysis, phylogenetic tree building, tumor clone and phenotype. \
 > Xenium Prime 5K analysis for the MRD sample.
 
 `Figure 6.R`
