@@ -30,8 +30,8 @@ The code covers the following analysis:
 > Detailed pipeline of the calculation of MRD composite score in the study cohort, and its validations in TCGA-OV and independent external cohorts.
 
 
-The demo dataset along with important intermediary results are stored in the `/data/` folder. \
-The inputs needed for MRD composite score pipeline are stored in the `/MRD_composite_score/` folder.
+The demo dataset along with important intermediary results are stored in the `data/` folder. \
+The inputs needed for MRD composite score pipeline are stored in the `MRD_composite_score/` folder.
 
 The source Visium data associated with this study can be downloaded from: https://zenodo.org/records/21844216.
 
