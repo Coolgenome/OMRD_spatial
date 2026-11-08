@@ -21,9 +21,13 @@ The code covers the following analysis:
 
 `Figure 5.R`
 > Spatial InferCNV analysis, phylogenetic tree building, tumor clone and phenotype.
+> Xenium Prime 5K analysis for the MRD sample.
 
 `Figure 6.R`
-> Tumor phenotype, spatially informed MRD composite score, validations.
+> Tumor phenotype analysis.
+
+`MRD_composite_score.R`
+> Detailed pipeline of the calculation of MRD composite score in the study cohort, and its validations in TCGA-OV and independent external cohorts.
 
 
 The demo dataset along with important intermediary results are stored in the `/data/` folder.
